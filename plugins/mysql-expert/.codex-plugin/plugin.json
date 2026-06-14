@@ -1,0 +1,12 @@
+{
+  "name": "mysql-expert",
+  "description": "Expert MySQL and MariaDB diagnostics, InnoDB tuning, replication, and operations. Activates for slow queries, InnoDB stalls, buffer pool sizing, replication lag, and lock contention.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Rajiv",
+    "url": "https://rajivonai.com"
+  },
+  "repository": "https://github.com/rajivonai/skills",
+  "license": "Apache-2.0",
+  "keywords": ["mysql", "mariadb", "innodb", "database", "dba", "performance", "replication"]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "oracle-expert",
+  "description": "Expert Oracle Database diagnostics, AWR/ASH analysis, optimizer tuning, and operations. Activates for DB Time analysis, wait events, plan regressions, SGA/PGA sizing, and ORA- errors.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Rajiv",
+    "url": "https://rajivonai.com"
+  },
+  "repository": "https://github.com/rajivonai/skills",
+  "license": "Apache-2.0",
+  "keywords": ["oracle", "database", "dba", "awr", "ash", "optimizer", "performance"]
+}

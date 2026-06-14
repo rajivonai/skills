@@ -1,0 +1,12 @@
+{
+  "name": "postgres-expert",
+  "description": "Expert PostgreSQL diagnostics, tuning, and operations. Activates for slow queries, vacuum/bloat, lock contention, replication lag, index analysis, and configuration review.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Rajiv",
+    "url": "https://rajivonai.com"
+  },
+  "repository": "https://github.com/rajivonai/skills",
+  "license": "Apache-2.0",
+  "keywords": ["postgresql", "postgres", "database", "dba", "vacuum", "performance", "replication", "aurora"]
+}

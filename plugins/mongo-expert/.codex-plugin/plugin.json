@@ -1,0 +1,12 @@
+{
+  "name": "mongo-expert",
+  "description": "Expert MongoDB schema design, index optimization, and operations. Activates for COLLSCAN queries, ESR index design, WiredTiger cache pressure, replica set health, and sharding issues.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Rajiv",
+    "url": "https://rajivonai.com"
+  },
+  "repository": "https://github.com/rajivonai/skills",
+  "license": "Apache-2.0",
+  "keywords": ["mongodb", "mongo", "nosql", "database", "wiredtiger", "replica-set", "sharding", "performance"]
+}
